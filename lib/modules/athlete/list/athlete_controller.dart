@@ -16,6 +16,8 @@ class AthleteController extends BaseController {
   final txtName = TextEditingController();
   final txtCity = TextEditingController();
   final txtInstagram = TextEditingController();
+  final txtTiktok = TextEditingController();
+  final txtYoutube = TextEditingController();
   final txtPhone = TextEditingController();
   final txtReason = TextEditingController();
 
@@ -44,6 +46,8 @@ class AthleteController extends BaseController {
     txtName.dispose();
     txtCity.dispose();
     txtInstagram.dispose();
+    txtTiktok.dispose();
+    txtYoutube.dispose();
     txtPhone.dispose();
     txtReason.dispose();
     super.onClose();
@@ -180,6 +184,12 @@ class AthleteController extends BaseController {
       name: txtName.text.trim(),
       phone: txtPhone.text.trim(),
       instagramUsername: txtInstagram.text.trim(),
+      tiktokUsername: txtTiktok.text.trim().isEmpty
+          ? null
+          : txtTiktok.text.trim(),
+      youtubeUsername: txtYoutube.text.trim().isEmpty
+          ? null
+          : txtYoutube.text.trim(),
       city: txtCity.text.trim(),
       trainingFocus: trainingFocus.value,
       reason: txtReason.text.trim(),

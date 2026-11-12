@@ -199,18 +199,40 @@ class TAthleteJoin extends StatelessWidget {
             children: [
               Expanded(
                 child: field(
+                  controller: controller.txtPhone,
+                  keyboardType: .phone,
+                  label: "Nomor WhatsApp",
+                  hintText: "08xx",
+                ),
+              ),
+              Expanded(
+                child: field(
                   controller: controller.txtInstagram,
                   keyboardType: .text,
                   label: "Instagram",
                   hintText: "@username",
                 ),
               ),
+            ],
+          ),
+          Row(
+            spacing: 16,
+            crossAxisAlignment: .start,
+            children: [
               Expanded(
                 child: field(
-                  controller: controller.txtPhone,
-                  keyboardType: .phone,
-                  label: "Nomor WhatsApp",
-                  hintText: "08xx",
+                  controller: controller.txtTiktok,
+                  keyboardType: .text,
+                  label: "TikTok",
+                  hintText: "@username",
+                ),
+              ),
+              Expanded(
+                child: field(
+                  controller: controller.txtYoutube,
+                  keyboardType: .text,
+                  label: "YouTube",
+                  hintText: "@channel",
                 ),
               ),
             ],

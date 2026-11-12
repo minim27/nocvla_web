@@ -171,16 +171,28 @@ class MAthleteJoin extends StatelessWidget {
             hintText: "Contoh: Bandung",
           ),
           field(
+            controller: controller.txtPhone,
+            keyboardType: .phone,
+            label: "Nomor WhatsApp",
+            hintText: "08xx",
+          ),
+          field(
             controller: controller.txtInstagram,
             keyboardType: .text,
             label: "Instagram",
             hintText: "@username",
           ),
           field(
-            controller: controller.txtPhone,
-            keyboardType: .phone,
-            label: "Nomor WhatsApp",
-            hintText: "08xx",
+            controller: controller.txtTiktok,
+            keyboardType: .text,
+            label: "TikTok",
+            hintText: "@username",
+          ),
+          field(
+            controller: controller.txtYoutube,
+            keyboardType: .text,
+            label: "YouTube",
+            hintText: "@channel",
           ),
           if (controller.resFocuses.isNotEmpty)
             Column(
